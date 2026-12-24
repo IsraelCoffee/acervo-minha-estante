@@ -322,8 +322,7 @@
         0.12,
         0.75,
         0.82
-      ],
-      "force": true
+      ]
     },
     {
       "id_excel": 28,
@@ -363,16 +362,6 @@
         0.94,
         0.98
       ]
-    },
-    {
-      "id_excel": 31,
-      "title": "O impacto social do Programa Espacial Brasileiro",
-      "author": "Júlio César Guedes Antunes",
-      "isbn": "9788546207336",
-      "image_url": "https://books.google.com/books/content?id=KHbIwAEACAAJ&printsec=frontcover&img=1&zoom=2&source=gbs_api",
-      "page_url": "https://pacolivros.com.br/produtos/o-impacto-social-do-programa-espacial-brasileiro/",
-      "image_source_page": "https://books.google.com/books/about/O_impacto_social_do_programa_espacial_Br.html?id=KHbIwAEACAAJ",
-      "force": true
     },
     {
       "id_excel": 32,
