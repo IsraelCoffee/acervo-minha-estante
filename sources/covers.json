@@ -4,6 +4,15 @@
   "target_max_file_size_kb": 100,
   "covers": [
     {
+      "id_excel": 1,
+      "title": "Cartas a um jovem economista",
+      "author": "Gustavo H. B. Franco",
+      "isbn": "9788535232769",
+      "image_url": "https://pictures.abebooks.com/isbn/9788535232769-us.jpg",
+      "page_url": "https://www.estantevirtual.com.br/livro/cartas-a-um-jovem-economista-FV7-9984-000-BK",
+      "force": true
+    },
+    {
       "id_excel": 2,
       "title": "Cartas de um diabo a seu aprendiz",
       "author": "C. S. Lewis",
@@ -259,6 +268,15 @@
       "image_source_page": "https://www.americanas.com.br/livro-a-etica-protestante-e-o-espirito-do-capitalismo-2449684748/p"
     },
     {
+      "id_excel": 21,
+      "title": "A energia nuclear para o Brasil",
+      "author": "Yuji Ishiguro",
+      "isbn": "9788534612555",
+      "image_url": "https://pictures.abebooks.com/isbn/9788534612555-us.jpg",
+      "page_url": "https://lojasebocultural.com.br/produto/a-energia-nuclear-para-o-brasil/",
+      "force": true
+    },
+    {
       "id_excel": 22,
       "title": "O Capital — extratos por Paul Lafargue",
       "author": "Karl Marx; Paul Lafargue",
@@ -449,8 +467,7 @@
         0.06,
         0.57,
         0.94
-      ],
-      "force": true
+      ]
     }
   ]
 }
