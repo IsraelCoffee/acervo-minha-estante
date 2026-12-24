@@ -71,7 +71,13 @@ def optimize(payload: bytes, crop: list[float] | None = None, quad: list[float] 
         image = image.crop(box)
 
     image.thumbnail((MAX_EDGE, MAX_EDGE), Image.Resampling.LANCZOS)
-    if image.mode not in ("RGB", "RGBA"):
+    # Flatten transparency on white so transparent product-photo backgrounds
+    # do not render as black in the shelf UI.
+    if image.mode == "RGBA":
+        background = Image.new("RGB", image.size, (255, 255, 255))
+        background.paste(image, mask=image.getchannel("A"))
+        image = background
+    elif image.mode != "RGB":
         image = image.convert("RGB")
 
     for quality in (BASE_QUALITY, 74, 70, 66):
