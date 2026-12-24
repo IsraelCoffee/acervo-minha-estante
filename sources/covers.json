@@ -267,6 +267,15 @@
       "image_source_page": "https://www.americanas.com.br/livro-a-etica-protestante-e-o-espirito-do-capitalismo-2449684748/p"
     },
     {
+      "id_excel": 21,
+      "title": "A energia nuclear para o Brasil",
+      "author": "Yuji Ishiguro",
+      "isbn": "9788534612555",
+      "source_type": "user_upload",
+      "image_url": null,
+      "image_source_page": "Fotografia enviada pelo usuário em 24/12/2026"
+    },
+    {
       "id_excel": 22,
       "title": "O Capital — extratos por Paul Lafargue",
       "author": "Karl Marx; Paul Lafargue",
@@ -370,6 +379,15 @@
         0.94,
         0.98
       ]
+    },
+    {
+      "id_excel": 31,
+      "title": "O impacto social do Programa Espacial Brasileiro",
+      "author": "Júlio César Guedes Antunes",
+      "isbn": "9788546207336",
+      "source_type": "user_upload",
+      "image_url": null,
+      "image_source_page": "Fotografia enviada pelo usuário em 24/12/2026"
     },
     {
       "id_excel": 32,
