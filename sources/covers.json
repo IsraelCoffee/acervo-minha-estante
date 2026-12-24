@@ -265,8 +265,7 @@
       "isbn": "9788563137272",
       "image_url": "https://veneta.com.br/cdn/shop/files/69acd66d9c783.jpg?v=1772934851&width=1000",
       "page_url": "https://veneta.com.br/products/o-capital",
-      "image_source_page": "https://veneta.com.br/products/o-capital",
-      "force": true
+      "image_source_page": "https://veneta.com.br/products/o-capital"
     },
     {
       "id_excel": 23,
@@ -275,8 +274,7 @@
       "isbn": "9788595070073",
       "image_url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/400692-1000-1000/805194_ampliada.jpg?v=637263009298630000",
       "page_url": "https://www.martinsfontespaulista.com.br/reflexoes-sobre-a-revolucao-na-franca",
-      "image_source_page": "https://www.videeditorial.com.br/",
-      "force": true
+      "image_source_page": "https://www.videeditorial.com.br/"
     },
     {
       "id_excel": 24,
@@ -291,8 +289,7 @@
         0.055,
         0.8,
         0.94
-      ],
-      "force": true
+      ]
     },
     {
       "id_excel": 25,
@@ -321,10 +318,10 @@
       "page_url": "https://www.estantevirtual.com.br/livro/a-igreja-e-o-mercado-uma-defesa-catolica-da-economia-de-livre-mercado-FU8-1720-000-BK",
       "image_source_page": "https://www.martinsfontespaulista.com.br/a-igreja-e-o-mercado--uma-defesa-catolica-da-economia-de-livre-mercado-878066/p",
       "crop": [
-        0.105,
-        0.17,
-        0.555,
-        0.8
+        0.095,
+        0.12,
+        0.75,
+        0.82
       ],
       "force": true
     },
@@ -341,8 +338,7 @@
         0.12,
         0.76,
         0.88
-      ],
-      "force": true
+      ]
     },
     {
       "id_excel": 29,
@@ -366,7 +362,16 @@
         0.02,
         0.94,
         0.98
-      ],
+      ]
+    },
+    {
+      "id_excel": 31,
+      "title": "O impacto social do Programa Espacial Brasileiro",
+      "author": "Júlio César Guedes Antunes",
+      "isbn": "9788546207336",
+      "image_url": "https://books.google.com/books/content?id=KHbIwAEACAAJ&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "page_url": "https://pacolivros.com.br/produtos/o-impacto-social-do-programa-espacial-brasileiro/",
+      "image_source_page": "https://books.google.com/books/about/O_impacto_social_do_programa_espacial_Br.html?id=KHbIwAEACAAJ",
       "force": true
     },
     {
@@ -381,8 +386,7 @@
         0.055,
         0.8,
         0.94
-      ],
-      "force": true
+      ]
     },
     {
       "id_excel": 33,
@@ -390,8 +394,7 @@
       "author": "Claudio Tognolli",
       "isbn": "9788582305218",
       "image_url": "https://acdn-us.mitiendanube.com/stores/295/338/products/traidores-da-patria-capa1-a67fe65e7a9bddf4f115531974157061-480-0.webp",
-      "page_url": "https://www.matrizeditora.com.br/",
-      "force": true
+      "page_url": "https://www.matrizeditora.com.br/"
     },
     {
       "id_excel": 34,
@@ -405,8 +408,7 @@
         0,
         0.83,
         1
-      ],
-      "force": true
+      ]
     },
     {
       "id_excel": 35,
@@ -420,8 +422,7 @@
         0,
         0.83,
         1
-      ],
-      "force": true
+      ]
     },
     {
       "id_excel": 36,
@@ -435,8 +436,7 @@
         0,
         0.83,
         1
-      ],
-      "force": true
+      ]
     }
   ]
 }
