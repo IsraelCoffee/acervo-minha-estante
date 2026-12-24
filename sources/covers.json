@@ -119,6 +119,137 @@
         180,
         270
       ]
+    },
+    {
+      "id_excel": 11,
+      "title": "O Jogador",
+      "author": "Fiódor Dostoiévski",
+      "isbn": "9786559575114",
+      "image_url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1625920-800-800/1094902.jpg?v=638481106937670000",
+      "page_url": "https://www.martinsfontespaulista.com.br/o-jogador-1094902/p",
+      "crop": [
+        0.16,
+        0.02,
+        0.84,
+        0.98
+      ],
+      "force": true
+    },
+    {
+      "id_excel": 12,
+      "title": "Nudge: Como tomar melhores decisões",
+      "author": "Richard H. Thaler; Cass R. Sunstein",
+      "isbn": "9788539007431",
+      "image_url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1561062-1000-1000/1054147.jpg?v=638222174060170000",
+      "page_url": "https://www.companhiadasletras.com.br/9788539007431-nudge--como-tomar-melhores-decisoes/p",
+      "crop": [
+        0.125,
+        0,
+        0.875,
+        1
+      ],
+      "force": true
+    },
+    {
+      "id_excel": 13,
+      "title": "Introdução à Economia",
+      "author": "N. Gregory Mankiw",
+      "isbn": "9788522127917",
+      "image_url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1677692-800-800/861814.jpg?v=638724388397270000",
+      "page_url": "https://www.martinsfontespaulista.com.br/introducao-a-economia-861814/p",
+      "crop": [
+        0.15,
+        0.03,
+        0.85,
+        0.97
+      ],
+      "force": true
+    },
+    {
+      "id_excel": 14,
+      "title": "Macroeconomia",
+      "author": "N. Gregory Mankiw",
+      "isbn": "9788597024531",
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2495/2495784/produto/271714376/302232-oued66qqr5.jpg",
+      "page_url": "https://www.martinsfontespaulista.com.br/macroeconomia-932376/p",
+      "force": true
+    },
+    {
+      "id_excel": 15,
+      "title": "Heartset: O Novo Mindset dos Negócios",
+      "author": "Patricia Meirelles",
+      "isbn": "9786550477073",
+      "image_url": "https://livrarialoyola.fbitsstatic.net/img/p/heartset-o-novo-mindset-dos-negocios-423008/617812.jpg?h=800&qs=ignore&v=202510142118&w=800",
+      "page_url": "https://www.citadel.com.br/livro/heartset/",
+      "force": true
+    },
+    {
+      "id_excel": 16,
+      "title": "O Livro Amarelo: Onde estamos?",
+      "author": "Partido Missão",
+      "isbn": "9786598327804",
+      "image_url": "https://livroamarelo.com/_next/image?q=75&url=%2Fv3%2Fs1-livro.png&w=1080",
+      "page_url": "https://livroamarelo.org.br/",
+      "image_source_page": "https://livroamarelo.com/",
+      "force": true
+    },
+    {
+      "id_excel": 17,
+      "title": "Cartas a um jovem político",
+      "author": "Fernando Henrique Cardoso",
+      "isbn": "9788535218664",
+      "image_url": "https://down-br.img.susercontent.com/file/fcc747a2bf9ee55773bfd32d89e68623",
+      "page_url": "https://www.estantevirtual.com.br/livro/cartas-a-um-jovem-politico-FV7-9987-000-BK",
+      "image_source_page": "https://shopee.com.br/Livro-Cartas-A-Um-Jovem-Pol%C3%ADtico-Fernando-Henrique-Cardoso-i.381527624.9113045267",
+      "quad": [
+        0.332,
+        0.094,
+        0.33,
+        0.844,
+        0.752,
+        0.881,
+        0.764,
+        0.15
+      ],
+      "quad_size": [
+        230,
+        345
+      ],
+      "force": true
+    },
+    {
+      "id_excel": 18,
+      "title": "Anatomia do Estado",
+      "author": "Murray H. Rothbard",
+      "isbn": "9788593751462",
+      "image_url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1682437-1000-1000/853485.jpg?v=638743702408230000",
+      "page_url": "https://www.martinsfontespaulista.com.br/anatomia-do-estado-853485/p",
+      "crop": [
+        0.18,
+        0.03,
+        0.82,
+        0.97
+      ],
+      "force": true
+    },
+    {
+      "id_excel": 19,
+      "title": "Tratado de economia doméstica: Como administrar a família",
+      "author": "Aristóteles; Santo Tomás de Aquino; G. K. Chesterton; Gustavo Corção",
+      "isbn": "9786587138572",
+      "image_url": "https://cdn.awsli.com.br/800x800/2073/2073204/produto/292535549/a89ea8a42df05017dbcba3e6d33438e348340ba2bf111dd3540517535dc98766-311l7b00nb.jpg",
+      "page_url": "https://www.martinsfontespaulista.com.br/tratado-de-economia-domestica-955032/p",
+      "image_source_page": "https://www.papelariadebrinquedo.com.br/livro-tratado-de-economia-domestica-vide-editorial",
+      "force": true
+    },
+    {
+      "id_excel": 20,
+      "title": "A ética protestante e o espírito do capitalismo",
+      "author": "Max Weber",
+      "isbn": "9788552101291",
+      "image_url": "https://www.edipro.com.br/wp-content/uploads/2020/07/a-etica-protestante-e-o-espirito-do-capitalismo-scaled-600x897.jpg",
+      "page_url": "https://edipro.com.br/livro/a-etica-protestante-e-o-espirito-do-capitalismo/",
+      "force": true
     }
   ]
 }
