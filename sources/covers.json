@@ -27,6 +27,15 @@
       "page_url": "https://www.record.com.br/products/a-jogada-do-seculo"
     },
     {
+      "id_excel": 4,
+      "title": "Uma Viagem pelo Universo da Economia",
+      "author": "Lucas Favaro",
+      "isbn": "9786501170220",
+      "image_url": "https://storage.googleapis.com/images.uiclap.com/capa/ua65439.jpg",
+      "page_url": "https://loja.uiclap.com/titulo/ua65439/",
+      "image_source_page": "https://blog.uiclap.com/uma-viagem-pelo-universo-da-economia/"
+    },
+    {
       "id_excel": 5,
       "title": "As seis lições",
       "author": "Ludwig von Mises",
@@ -71,29 +80,6 @@
       ]
     },
     {
-      "id_excel": 10,
-      "title": "Vidas Secas",
-      "author": "Graciliano Ramos",
-      "isbn": "9786550971298",
-      "image_url": "https://livrarialoyola.fbitsstatic.net/img/p/vidas-secas-334013/528801.jpg?h=800&qs=ignore&v=no-change&w=800",
-      "page_url": "https://www.livrarialoyola.com.br/produto/vidas-secas-334013",
-      "crop": [
-        0.156,
-        0,
-        0.844,
-        1
-      ]
-    },
-    {
-      "id_excel": 4,
-      "title": "Uma Viagem pelo Universo da Economia",
-      "author": "Lucas Favaro",
-      "isbn": "9786501170220",
-      "image_url": "https://storage.googleapis.com/images.uiclap.com/capa/ua65439.jpg",
-      "page_url": "https://loja.uiclap.com/titulo/ua65439/",
-      "image_source_page": "https://blog.uiclap.com/uma-viagem-pelo-universo-da-economia/"
-    },
-    {
       "id_excel": 9,
       "title": "30 anos do Real: crônicas no calor do momento",
       "author": "Gustavo H. B. Franco (org.); Pedro Malan; Edmar Bacha",
@@ -114,6 +100,20 @@
       "quad_size": [
         180,
         270
+      ]
+    },
+    {
+      "id_excel": 10,
+      "title": "Vidas Secas",
+      "author": "Graciliano Ramos",
+      "isbn": "9786550971298",
+      "image_url": "https://livrarialoyola.fbitsstatic.net/img/p/vidas-secas-334013/528801.jpg?h=800&qs=ignore&v=no-change&w=800",
+      "page_url": "https://www.livrarialoyola.com.br/produto/vidas-secas-334013",
+      "crop": [
+        0.156,
+        0,
+        0.844,
+        1
       ]
     },
     {
@@ -178,7 +178,8 @@
         0,
         0.875,
         1
-      ]
+      ],
+      "force": true
     },
     {
       "id_excel": 16,
@@ -201,8 +202,7 @@
       "quad_size": [
         420,
         600
-      ],
-      "force": true
+      ]
     },
     {
       "id_excel": 17,
@@ -225,8 +225,7 @@
       "quad_size": [
         280,
         420
-      ],
-      "force": true
+      ]
     },
     {
       "id_excel": 18,
@@ -258,8 +257,90 @@
       "isbn": "9788552101291",
       "image_url": "https://americanas.vtexassets.com/arquivos/ids/30546636/2449684748_1_xlarge.jpg?v=638794235455070000",
       "page_url": "https://edipro.com.br/livro/a-etica-protestante-e-o-espirito-do-capitalismo/",
-      "image_source_page": "https://www.americanas.com.br/livro-a-etica-protestante-e-o-espirito-do-capitalismo-2449684748/p",
+      "image_source_page": "https://www.americanas.com.br/livro-a-etica-protestante-e-o-espirito-do-capitalismo-2449684748/p"
+    },
+    {
+      "id_excel": 22,
+      "title": "O Capital — extratos por Paul Lafargue",
+      "author": "Karl Marx; Paul Lafargue",
+      "isbn": "9788563137272",
+      "image_url": "https://www.veneta.com.br/web/image/product.template/366/image_1920?unique=f6f59f4",
+      "page_url": "https://veneta.com.br/products/o-capital",
+      "image_source_page": "https://veneta.com.br/products/o-capital"
+    },
+    {
+      "id_excel": 23,
+      "title": "Reflexões sobre a revolução na França",
+      "author": "Edmund Burke",
+      "isbn": "9788595070073",
+      "image_url": "https://www.conteudoconservador.com.br/cdn/shop/products/design-sem-nome-641-5acb773b83f1675fe116613831107541-640-01-c5ed17d1fbbe003e2d16656991942452-1024-1024.png?v=1667252182&width=1445",
+      "page_url": "https://www.conteudoconservador.com.br/",
+      "image_source_page": "https://www.videeditorial.com.br/"
+    },
+    {
+      "id_excel": 24,
+      "title": "Manual de debate político",
+      "author": "Kim Kataguiri",
+      "isbn": "9786586618679",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/db/56/4a/db564a40-b833-33c8-ca57-96d51cabb1a3/1043290293.jpg/1200x1200wz.jpg",
+      "page_url": "https://www.edicoes70.com.br/",
+      "image_source_page": "https://books.apple.com/br/book/manual-de-debate-pol%C3%ADtico",
       "force": true
+    },
+    {
+      "id_excel": 25,
+      "title": "A arte da política econômica",
+      "author": "Vários autores; organização de José Augusto C. Fernandes",
+      "isbn": "9786587518503",
+      "image_url": "https://s2-oglobo.glbimg.com/o5CeKOyU2HzXA6OU60GsnS60AtE%3D/1200x/smart/filters%3Acover%28%29%3Astrip_icc%28%29/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2023/3/n/pISEEDTCS5Y7rmHAb0cQ/capa-aartedapoliticaeconomica-300dpi.jpg",
+      "page_url": "https://www.intrinseca.com.br/",
+      "image_source_page": "https://oglobo.globo.com/"
+    },
+    {
+      "id_excel": 26,
+      "title": "Os erros fatais do socialismo",
+      "author": "F. A. Hayek",
+      "isbn": "9788562409974",
+      "image_url": "https://faroeditorial.com.br/site2024/wp-content/uploads/2020/11/Os-erros-fatais-do-socialismo-524x836.jpg",
+      "page_url": "https://faroeditorial.com.br/produto/os-erros-fatais-do-socialismo/",
+      "image_source_page": "https://faroeditorial.com.br/produto/os-erros-fatais-do-socialismo/"
+    },
+    {
+      "id_excel": 27,
+      "title": "A igreja e o mercado",
+      "author": "Thomas E. Woods Jr.",
+      "isbn": "9788595070622",
+      "image_url": "https://static.estantevirtual.com.br/book/00/FU8-1720-000/FU8-1720-000_detail1.jpg?ims=fit-in%2F600x800%2Ffilters%3Afill%28fff%29%3Aquality%28100%29&ts=1734119087133",
+      "page_url": "https://www.estantevirtual.com.br/livro/a-igreja-e-o-mercado-uma-defesa-catolica-da-economia-de-livre-mercado-FU8-1720-000-BK",
+      "image_source_page": "https://www.martinsfontespaulista.com.br/a-igreja-e-o-mercado--uma-defesa-catolica-da-economia-de-livre-mercado-878066/p",
+      "force": true
+    },
+    {
+      "id_excel": 28,
+      "title": "Formação Econômica do Brasil",
+      "author": "Celso Furtado",
+      "isbn": "9788535909524",
+      "image_url": "https://ciadasletras.vtexassets.com/arquivos/ids/216799/capa-recolor2-9788535909524.jpg?v=639238598674570000",
+      "page_url": "https://www.companhiadasletras.com.br/livro/9788535909524/formacao-economica-do-brasil",
+      "image_source_page": "https://www.companhiadasletras.com.br/"
+    },
+    {
+      "id_excel": 29,
+      "title": "A Riqueza das Nações",
+      "author": "Adam Smith",
+      "isbn": "9788595071858",
+      "image_url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1561152-1000-1000/1054166.jpg?v=638942612997300000",
+      "page_url": "https://www.martinsfontespaulista.com.br/a-riqueza-das-nacoes--uma-investigacao-sobre-sua-natureza-e-suas-causas-1054166/p",
+      "image_source_page": "https://www.videeditorial.com.br/"
+    },
+    {
+      "id_excel": 30,
+      "title": "História do pensamento econômico",
+      "author": "Roberson de Oliveira; Adilson Marques Gennari",
+      "isbn": "9788571440142",
+      "image_url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1311600-1000-1000/869160_ampliada.jpg?v=637358926332570000",
+      "page_url": "https://www.martinsfontespaulista.com.br/historia-do-pensamento-economico-869160/p",
+      "image_source_page": "https://www.martinsfontespaulista.com.br/historia-do-pensamento-economico-869160/p"
     }
   ]
 }
