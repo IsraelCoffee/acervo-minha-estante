@@ -115,6 +115,10 @@ def main() -> int:
         book_id = int(item["id_excel"])
         target = ROOT / "livros" / f"{book_id:03d}" / "capa.webp"
 
+        if item.get("source_type") == "user_upload":
+            print(f"SKIP {book_id:03d}: imagem fornecida pelo usuário já está no repositório")
+            continue
+
         if target.exists() and not item.get("force", False):
             print(f"SKIP {book_id:03d}: já existe {target.relative_to(ROOT)}")
             continue
