@@ -33,7 +33,7 @@ def download_image(url: str, referer: str | None = None) -> bytes:
     return payload
 
 
-def optimize(payload: bytes, crop: list[float] | None = None) -> tuple[bytes, tuple[int, int]]:
+def optimize(payload: bytes, crop: list[float] | None = None, quad: list[float] | None = None, quad_size: list[int] | None = None) -> tuple[bytes, tuple[int, int]]:
     with Image.open(io.BytesIO(payload)) as opened:
         image = ImageOps.exif_transpose(opened)
         image.load()
@@ -41,8 +41,24 @@ def optimize(payload: bytes, crop: list[float] | None = None) -> tuple[bytes, tu
     if image.width < 100 or image.height < 100:
         raise ValueError(f"resolução original insuficiente: {image.width}x{image.height}")
 
+    # Optional normalized perspective correction: points are UL, LL, LR, UR.
+    if quad:
+        if len(quad) != 8 or any(point < 0 or point > 1 for point in quad):
+            raise ValueError("coordenadas de perspectiva inválidas")
+        if not quad_size or len(quad_size) != 2 or min(quad_size) < 100:
+            raise ValueError("tamanho de saída da perspectiva inválido")
+        data = tuple(
+            round(value * (image.width if index % 2 == 0 else image.height))
+            for index, value in enumerate(quad)
+        )
+        image = image.transform(
+            tuple(quad_size),
+            Image.Transform.QUAD,
+            data,
+            resample=Image.Resampling.BICUBIC,
+        )
     # Optional normalized crop [left, top, right, bottom], relative to source size.
-    if crop:
+    elif crop:
         if len(crop) != 4 or not (0 <= crop[0] < crop[2] <= 1 and 0 <= crop[1] < crop[3] <= 1):
             raise ValueError("coordenadas de recorte inválidas")
         left, top, right, bottom = crop
@@ -99,7 +115,7 @@ def main() -> int:
 
         try:
             payload = download_image(item["image_url"], item.get("page_url"))
-            optimized, dimensions = optimize(payload, item.get("crop"))
+            optimized, dimensions = optimize(payload, item.get("crop"), item.get("quad"), item.get("quad_size"))
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(optimized)
             print(
