@@ -426,6 +426,26 @@
         0.83,
         1
       ]
+    },
+    {
+      "id_excel": 37,
+      "title": "A construção da sociedade econômica",
+      "author": "Robert L. Heilbroner; William Milberg",
+      "isbn": "9788577801657",
+      "image_url": "https://dl4326nmjp5rc.cloudfront.net/Custom/Content/Products/99/10/991049_a-construcao-da-sociedade-economica_l7_639204521537215121.webp",
+      "page_url": "https://loja.grupoa.com.br/a-construcao-da-sociedade-economica-p991049",
+      "image_source_page": "https://loja.grupoa.com.br/a-construcao-da-sociedade-economica-p991049",
+      "force": true
+    },
+    {
+      "id_excel": 38,
+      "title": "Um ensaio sobre a natureza e a importância da Ciência Econômica",
+      "author": "Lionel Robbins",
+      "isbn": "9788502175396",
+      "image_url": "https://bcdn.proximolivro.net/img/166406/um-ensaio-sobre-a-natureza-e-a-importancia-da-ciencia-economica.jpeg?width=980",
+      "page_url": "https://proximolivro.net/um-ensaio-sobre-a-natureza-e-a-importancia-da-ciencia-economica/166406",
+      "image_source_page": "https://proximolivro.net/um-ensaio-sobre-a-natureza-e-a-importancia-da-ciencia-economica/166406",
+      "force": true
     }
   ]
 }
