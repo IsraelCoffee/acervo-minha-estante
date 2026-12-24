@@ -178,8 +178,7 @@
         0,
         0.875,
         1
-      ],
-      "force": true
+      ]
     },
     {
       "id_excel": 16,
@@ -264,18 +263,20 @@
       "title": "O Capital — extratos por Paul Lafargue",
       "author": "Karl Marx; Paul Lafargue",
       "isbn": "9788563137272",
-      "image_url": "https://www.veneta.com.br/web/image/product.template/366/image_1920?unique=f6f59f4",
+      "image_url": "https://veneta.com.br/cdn/shop/files/69acd66d9c783.jpg?v=1772934851&width=1000",
       "page_url": "https://veneta.com.br/products/o-capital",
-      "image_source_page": "https://veneta.com.br/products/o-capital"
+      "image_source_page": "https://veneta.com.br/products/o-capital",
+      "force": true
     },
     {
       "id_excel": 23,
       "title": "Reflexões sobre a revolução na França",
       "author": "Edmund Burke",
       "isbn": "9788595070073",
-      "image_url": "https://www.conteudoconservador.com.br/cdn/shop/products/design-sem-nome-641-5acb773b83f1675fe116613831107541-640-01-c5ed17d1fbbe003e2d16656991942452-1024-1024.png?v=1667252182&width=1445",
-      "page_url": "https://www.conteudoconservador.com.br/",
-      "image_source_page": "https://www.videeditorial.com.br/"
+      "image_url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/400692-1000-1000/805194_ampliada.jpg?v=637263009298630000",
+      "page_url": "https://www.martinsfontespaulista.com.br/reflexoes-sobre-a-revolucao-na-franca",
+      "image_source_page": "https://www.videeditorial.com.br/",
+      "force": true
     },
     {
       "id_excel": 24,
@@ -285,6 +286,12 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/db/56/4a/db564a40-b833-33c8-ca57-96d51cabb1a3/1043290293.jpg/1200x1200wz.jpg",
       "page_url": "https://www.edicoes70.com.br/",
       "image_source_page": "https://books.apple.com/br/book/manual-de-debate-pol%C3%ADtico",
+      "crop": [
+        0.2,
+        0.055,
+        0.8,
+        0.94
+      ],
       "force": true
     },
     {
@@ -313,6 +320,12 @@
       "image_url": "https://static.estantevirtual.com.br/book/00/FU8-1720-000/FU8-1720-000_detail1.jpg?ims=fit-in%2F600x800%2Ffilters%3Afill%28fff%29%3Aquality%28100%29&ts=1734119087133",
       "page_url": "https://www.estantevirtual.com.br/livro/a-igreja-e-o-mercado-uma-defesa-catolica-da-economia-de-livre-mercado-FU8-1720-000-BK",
       "image_source_page": "https://www.martinsfontespaulista.com.br/a-igreja-e-o-mercado--uma-defesa-catolica-da-economia-de-livre-mercado-878066/p",
+      "crop": [
+        0.105,
+        0.17,
+        0.555,
+        0.8
+      ],
       "force": true
     },
     {
@@ -322,7 +335,14 @@
       "isbn": "9788535909524",
       "image_url": "https://ciadasletras.vtexassets.com/arquivos/ids/216799/capa-recolor2-9788535909524.jpg?v=639238598674570000",
       "page_url": "https://www.companhiadasletras.com.br/livro/9788535909524/formacao-economica-do-brasil",
-      "image_source_page": "https://www.companhiadasletras.com.br/"
+      "image_source_page": "https://www.companhiadasletras.com.br/",
+      "crop": [
+        0.24,
+        0.12,
+        0.76,
+        0.88
+      ],
+      "force": true
     },
     {
       "id_excel": 29,
@@ -340,7 +360,83 @@
       "isbn": "9788571440142",
       "image_url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1311600-1000-1000/869160_ampliada.jpg?v=637358926332570000",
       "page_url": "https://www.martinsfontespaulista.com.br/historia-do-pensamento-economico-869160/p",
-      "image_source_page": "https://www.martinsfontespaulista.com.br/historia-do-pensamento-economico-869160/p"
+      "image_source_page": "https://www.martinsfontespaulista.com.br/historia-do-pensamento-economico-869160/p",
+      "crop": [
+        0.06,
+        0.02,
+        0.94,
+        0.98
+      ],
+      "force": true
+    },
+    {
+      "id_excel": 32,
+      "title": "Bitcoin: a moeda na era digital",
+      "author": "Fernando Ulrich",
+      "isbn": "9788581190761",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/62/39/2e/62392e75-9658-96cd-0111-b1b1f2701c21/1020571939.jpg/1200x1200wz.jpg",
+      "page_url": "https://www.mises.org.br/",
+      "crop": [
+        0.2,
+        0.055,
+        0.8,
+        0.94
+      ],
+      "force": true
+    },
+    {
+      "id_excel": 33,
+      "title": "Traidores da pátria",
+      "author": "Claudio Tognolli",
+      "isbn": "9788582305218",
+      "image_url": "https://acdn-us.mitiendanube.com/stores/295/338/products/traidores-da-patria-capa1-a67fe65e7a9bddf4f115531974157061-480-0.webp",
+      "page_url": "https://www.matrizeditora.com.br/",
+      "force": true
+    },
+    {
+      "id_excel": 34,
+      "title": "Quincas Borba",
+      "author": "Machado de Assis",
+      "isbn": "9786554700009",
+      "image_url": "https://down-br.img.susercontent.com/file/sg-11134201-7rcdw-ls1gqdng9ot286",
+      "page_url": "https://www.itatiaia.com.br/",
+      "crop": [
+        0.165,
+        0,
+        0.83,
+        1
+      ],
+      "force": true
+    },
+    {
+      "id_excel": 35,
+      "title": "Dom Casmurro",
+      "author": "Machado de Assis",
+      "isbn": "9786554700016",
+      "image_url": "https://down-br.img.susercontent.com/file/sg-11134201-7rdw2-m1hc2w21riqv31",
+      "page_url": "https://www.itatiaia.com.br/",
+      "crop": [
+        0.165,
+        0,
+        0.83,
+        1
+      ],
+      "force": true
+    },
+    {
+      "id_excel": 36,
+      "title": "Memórias Póstumas de Brás Cubas",
+      "author": "Machado de Assis",
+      "isbn": "9786554700078",
+      "image_url": "https://down-br.img.susercontent.com/file/sg-11134201-7rd6n-m74ehsfm99cr04",
+      "page_url": "https://www.itatiaia.com.br/",
+      "crop": [
+        0.165,
+        0,
+        0.83,
+        1
+      ],
+      "force": true
     }
   ]
 }
