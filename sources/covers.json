@@ -434,8 +434,7 @@
       "isbn": "9788577801657",
       "image_url": "https://dl4326nmjp5rc.cloudfront.net/Custom/Content/Products/99/10/991049_a-construcao-da-sociedade-economica_l7_639204521537215121.webp",
       "page_url": "https://loja.grupoa.com.br/a-construcao-da-sociedade-economica-p991049",
-      "image_source_page": "https://loja.grupoa.com.br/a-construcao-da-sociedade-economica-p991049",
-      "force": true
+      "image_source_page": "https://loja.grupoa.com.br/a-construcao-da-sociedade-economica-p991049"
     },
     {
       "id_excel": 38,
@@ -445,6 +444,12 @@
       "image_url": "https://bcdn.proximolivro.net/img/166406/um-ensaio-sobre-a-natureza-e-a-importancia-da-ciencia-economica.jpeg?width=980",
       "page_url": "https://proximolivro.net/um-ensaio-sobre-a-natureza-e-a-importancia-da-ciencia-economica/166406",
       "image_source_page": "https://proximolivro.net/um-ensaio-sobre-a-natureza-e-a-importancia-da-ciencia-economica/166406",
+      "crop": [
+        0.205,
+        0.06,
+        0.57,
+        0.94
+      ],
       "force": true
     }
   ]
