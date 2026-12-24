@@ -10,7 +10,14 @@
       "isbn": "9788578601843",
       "image_url": "https://acdn-us.mitiendanube.com/stores/001/622/660/products/1172941238-cartas-de-um-diabo-para-seu-aprendiz-livro-c-s-lewis-editora-thomas-nelson-sku-45886-capa-lateral-mi-jpg-0945ba11018cabeb5e16757090365679-1024-1024.webp",
       "page_url": "https://thomasnelson.com.br/products/cartas-de-um-diabo-a-seu-aprendiz-cs-lewis",
-      "image_source_page": "https://www.tendagospel.com.br/produtos/livro-cartas-de-um-diabo-ao-seu-aprendiz-c-s-lewis-brochura/"
+      "image_source_page": "https://www.tendagospel.com.br/produtos/livro-cartas-de-um-diabo-ao-seu-aprendiz-c-s-lewis-brochura/",
+      "crop": [
+        0.235,
+        0.07,
+        0.747,
+        0.93
+      ],
+      "force": true
     },
     {
       "id_excel": 3,
@@ -42,7 +49,14 @@
       "author": "F. A. Hayek",
       "isbn": "9786586041460",
       "image_url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1363134-800-800/932147.jpg?v=637472741555100000",
-      "page_url": "https://www.martinsfontespaulista.com.br/o-renascimento-do-liberalismo-932147/p"
+      "page_url": "https://www.martinsfontespaulista.com.br/o-renascimento-do-liberalismo-932147/p",
+      "crop": [
+        0.172,
+        0,
+        0.83,
+        1
+      ],
+      "force": true
     },
     {
       "id_excel": 8,
@@ -50,7 +64,14 @@
       "author": "Robbie Mochrie",
       "isbn": "9786555665550",
       "image_url": "https://livrarialoyola.fbitsstatic.net/img/p/como-pensar-como-um-economista-grandes-economistas-que-moldaram-o-mundo-e-o-que-eles-tem-para-nos-e-405665/600464.jpg?h=800&qs=ignore&v=202503011807&w=800",
-      "page_url": "https://www.travessa.com.br/como-pensar-como-um-economista-grandes-economistas-que-moldaram-o-mundo-e-o-que-eles-tem-para-nos-ensinar/artigo/959515f0-4e99-4384-9d53-113644b5ec12"
+      "page_url": "https://www.travessa.com.br/como-pensar-como-um-economista-grandes-economistas-que-moldaram-o-mundo-e-o-que-eles-tem-para-nos-ensinar/artigo/959515f0-4e99-4384-9d53-113644b5ec12",
+      "crop": [
+        0.234,
+        0,
+        0.766,
+        1
+      ],
+      "force": true
     },
     {
       "id_excel": 10,
@@ -58,7 +79,14 @@
       "author": "Graciliano Ramos",
       "isbn": "9786550971298",
       "image_url": "https://livrarialoyola.fbitsstatic.net/img/p/vidas-secas-334013/528801.jpg?h=800&qs=ignore&v=no-change&w=800",
-      "page_url": "https://www.livrarialoyola.com.br/produto/vidas-secas-334013"
+      "page_url": "https://www.livrarialoyola.com.br/produto/vidas-secas-334013",
+      "crop": [
+        0.156,
+        0,
+        0.844,
+        1
+      ],
+      "force": true
     }
   ]
 }
