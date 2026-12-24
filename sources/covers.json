@@ -16,8 +16,7 @@
         0.07,
         0.747,
         0.93
-      ],
-      "force": true
+      ]
     },
     {
       "id_excel": 3,
@@ -55,8 +54,7 @@
         0,
         0.83,
         1
-      ],
-      "force": true
+      ]
     },
     {
       "id_excel": 8,
@@ -70,8 +68,7 @@
         0,
         0.766,
         1
-      ],
-      "force": true
+      ]
     },
     {
       "id_excel": 10,
@@ -85,8 +82,7 @@
         0,
         0.844,
         1
-      ],
-      "force": true
+      ]
     },
     {
       "id_excel": 4,
@@ -132,8 +128,7 @@
         0.02,
         0.84,
         0.98
-      ],
-      "force": true
+      ]
     },
     {
       "id_excel": 12,
@@ -147,8 +142,7 @@
         0,
         0.875,
         1
-      ],
-      "force": true
+      ]
     },
     {
       "id_excel": 13,
@@ -162,8 +156,7 @@
         0.03,
         0.85,
         0.97
-      ],
-      "force": true
+      ]
     },
     {
       "id_excel": 14,
@@ -171,8 +164,7 @@
       "author": "N. Gregory Mankiw",
       "isbn": "9788597024531",
       "image_url": "https://cdn.awsli.com.br/2500x2500/2495/2495784/produto/271714376/302232-oued66qqr5.jpg",
-      "page_url": "https://www.martinsfontespaulista.com.br/macroeconomia-932376/p",
-      "force": true
+      "page_url": "https://www.martinsfontespaulista.com.br/macroeconomia-932376/p"
     },
     {
       "id_excel": 15,
@@ -181,7 +173,12 @@
       "isbn": "9786550477073",
       "image_url": "https://livrarialoyola.fbitsstatic.net/img/p/heartset-o-novo-mindset-dos-negocios-423008/617812.jpg?h=800&qs=ignore&v=202510142118&w=800",
       "page_url": "https://www.citadel.com.br/livro/heartset/",
-      "force": true
+      "crop": [
+        0.125,
+        0,
+        0.875,
+        1
+      ]
     },
     {
       "id_excel": 16,
@@ -191,6 +188,20 @@
       "image_url": "https://livroamarelo.com/_next/image?q=75&url=%2Fv3%2Fs1-livro.png&w=1080",
       "page_url": "https://livroamarelo.org.br/",
       "image_source_page": "https://livroamarelo.com/",
+      "quad": [
+        0.133,
+        0.025,
+        0.182,
+        0.928,
+        0.756,
+        0.872,
+        0.717,
+        0.025
+      ],
+      "quad_size": [
+        420,
+        600
+      ],
       "force": true
     },
     {
@@ -202,18 +213,18 @@
       "page_url": "https://www.estantevirtual.com.br/livro/cartas-a-um-jovem-politico-FV7-9987-000-BK",
       "image_source_page": "https://shopee.com.br/Livro-Cartas-A-Um-Jovem-Pol%C3%ADtico-Fernando-Henrique-Cardoso-i.381527624.9113045267",
       "quad": [
-        0.332,
-        0.094,
-        0.33,
-        0.844,
-        0.752,
-        0.881,
+        0.277,
+        0.09,
+        0.277,
+        0.846,
         0.764,
-        0.15
+        0.882,
+        0.768,
+        0.139
       ],
       "quad_size": [
-        230,
-        345
+        280,
+        420
       ],
       "force": true
     },
@@ -229,8 +240,7 @@
         0.03,
         0.82,
         0.97
-      ],
-      "force": true
+      ]
     },
     {
       "id_excel": 19,
@@ -239,16 +249,16 @@
       "isbn": "9786587138572",
       "image_url": "https://cdn.awsli.com.br/800x800/2073/2073204/produto/292535549/a89ea8a42df05017dbcba3e6d33438e348340ba2bf111dd3540517535dc98766-311l7b00nb.jpg",
       "page_url": "https://www.martinsfontespaulista.com.br/tratado-de-economia-domestica-955032/p",
-      "image_source_page": "https://www.papelariadebrinquedo.com.br/livro-tratado-de-economia-domestica-vide-editorial",
-      "force": true
+      "image_source_page": "https://www.papelariadebrinquedo.com.br/livro-tratado-de-economia-domestica-vide-editorial"
     },
     {
       "id_excel": 20,
       "title": "A ética protestante e o espírito do capitalismo",
       "author": "Max Weber",
       "isbn": "9788552101291",
-      "image_url": "https://www.edipro.com.br/wp-content/uploads/2020/07/a-etica-protestante-e-o-espirito-do-capitalismo-scaled-600x897.jpg",
+      "image_url": "https://americanas.vtexassets.com/arquivos/ids/30546636/2449684748_1_xlarge.jpg?v=638794235455070000",
       "page_url": "https://edipro.com.br/livro/a-etica-protestante-e-o-espirito-do-capitalismo/",
+      "image_source_page": "https://www.americanas.com.br/livro-a-etica-protestante-e-o-espirito-do-capitalismo-2449684748/p",
       "force": true
     }
   ]
