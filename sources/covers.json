@@ -87,6 +87,38 @@
         1
       ],
       "force": true
+    },
+    {
+      "id_excel": 4,
+      "title": "Uma Viagem pelo Universo da Economia",
+      "author": "Lucas Favaro",
+      "isbn": "9786501170220",
+      "image_url": "https://storage.googleapis.com/images.uiclap.com/capa/ua65439.jpg",
+      "page_url": "https://loja.uiclap.com/titulo/ua65439/",
+      "image_source_page": "https://blog.uiclap.com/uma-viagem-pelo-universo-da-economia/"
+    },
+    {
+      "id_excel": 9,
+      "title": "30 anos do Real: crônicas no calor do momento",
+      "author": "Gustavo H. B. Franco (org.); Pedro Malan; Edmar Bacha",
+      "isbn": "9786587518435",
+      "image_url": "https://pbs.twimg.com/media/GUNmLWqWMAAoX1x.jpg",
+      "page_url": "https://www.martinsfontespaulista.com.br/30-anos-do-real-1097290/p",
+      "image_source_page": "https://x.com/CasadasGarcas",
+      "quad": [
+        0.08594,
+        0.21094,
+        0.08789,
+        0.72656,
+        0.44922,
+        0.74609,
+        0.45117,
+        0.23047
+      ],
+      "quad_size": [
+        180,
+        270
+      ]
     }
   ]
 }
