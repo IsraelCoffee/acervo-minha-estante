@@ -33,13 +33,26 @@ def download_image(url: str, referer: str | None = None) -> bytes:
     return payload
 
 
-def optimize(payload: bytes) -> tuple[bytes, tuple[int, int]]:
+def optimize(payload: bytes, crop: list[float] | None = None) -> tuple[bytes, tuple[int, int]]:
     with Image.open(io.BytesIO(payload)) as opened:
         image = ImageOps.exif_transpose(opened)
         image.load()
 
     if image.width < 100 or image.height < 100:
         raise ValueError(f"resolução original insuficiente: {image.width}x{image.height}")
+
+    # Optional normalized crop [left, top, right, bottom], relative to source size.
+    if crop:
+        if len(crop) != 4 or not (0 <= crop[0] < crop[2] <= 1 and 0 <= crop[1] < crop[3] <= 1):
+            raise ValueError("coordenadas de recorte inválidas")
+        left, top, right, bottom = crop
+        box = (
+            round(image.width * left),
+            round(image.height * top),
+            round(image.width * right),
+            round(image.height * bottom),
+        )
+        image = image.crop(box)
 
     image.thumbnail((MAX_EDGE, MAX_EDGE), Image.Resampling.LANCZOS)
     if image.mode not in ("RGB", "RGBA"):
@@ -86,7 +99,7 @@ def main() -> int:
 
         try:
             payload = download_image(item["image_url"], item.get("page_url"))
-            optimized, dimensions = optimize(payload)
+            optimized, dimensions = optimize(payload, item.get("crop"))
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(optimized)
             print(
