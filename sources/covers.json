@@ -1,0 +1,64 @@
+{
+  "format": "webp",
+  "max_edge_px": 640,
+  "target_max_file_size_kb": 100,
+  "covers": [
+    {
+      "id_excel": 2,
+      "title": "Cartas de um diabo a seu aprendiz",
+      "author": "C. S. Lewis",
+      "isbn": "9788578601843",
+      "image_url": "https://acdn-us.mitiendanube.com/stores/001/622/660/products/1172941238-cartas-de-um-diabo-para-seu-aprendiz-livro-c-s-lewis-editora-thomas-nelson-sku-45886-capa-lateral-mi-jpg-0945ba11018cabeb5e16757090365679-1024-1024.webp",
+      "page_url": "https://thomasnelson.com.br/products/cartas-de-um-diabo-a-seu-aprendiz-cs-lewis",
+      "image_source_page": "https://www.tendagospel.com.br/produtos/livro-cartas-de-um-diabo-ao-seu-aprendiz-c-s-lewis-brochura/"
+    },
+    {
+      "id_excel": 3,
+      "title": "A jogada do século",
+      "author": "Michael Lewis",
+      "isbn": "9788576845058",
+      "image_url": "https://www.record.com.br/cdn/shop/files/cc5bc3a067e23e9e715448ec9ed89b04_2905ef60-b8d3-4232-a189-1889d212121e_1000x.jpg?v=1778325586",
+      "page_url": "https://www.record.com.br/products/a-jogada-do-seculo"
+    },
+    {
+      "id_excel": 5,
+      "title": "As seis lições",
+      "author": "Ludwig von Mises",
+      "isbn": "9788593751257",
+      "image_url": "https://img.travessa.com.br/livro/GR/a4/a4bf8ab3-1ced-4e34-bc1e-847c260edfbe.jpg",
+      "page_url": "https://www.travessa.com.br/as-seis-licoes/artigo/a4bf8ab3-1ced-4e34-bc1e-847c260edfbe"
+    },
+    {
+      "id_excel": 6,
+      "title": "F. A. Hayek e o Estado de Direito",
+      "author": "Anderson Paz",
+      "isbn": "9786584784048",
+      "image_url": "https://img.travessa.com.br/livro/GR/56/56584c3d-78fb-4110-b4fc-26cc2af4f0ad.jpg",
+      "page_url": "https://www.travessa.com.br/f-a-hayek-e-o-estado-de-direito-uma-ordem-juridica-de-liberdade/artigo/56584c3d-78fb-4110-b4fc-26cc2af4f0ad"
+    },
+    {
+      "id_excel": 7,
+      "title": "O renascimento do liberalismo",
+      "author": "F. A. Hayek",
+      "isbn": "9786586041460",
+      "image_url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1363134-800-800/932147.jpg?v=637472741555100000",
+      "page_url": "https://www.martinsfontespaulista.com.br/o-renascimento-do-liberalismo-932147/p"
+    },
+    {
+      "id_excel": 8,
+      "title": "Como pensar como um economista",
+      "author": "Robbie Mochrie",
+      "isbn": "9786555665550",
+      "image_url": "https://livrarialoyola.fbitsstatic.net/img/p/como-pensar-como-um-economista-grandes-economistas-que-moldaram-o-mundo-e-o-que-eles-tem-para-nos-e-405665/600464.jpg?h=800&qs=ignore&v=202503011807&w=800",
+      "page_url": "https://www.travessa.com.br/como-pensar-como-um-economista-grandes-economistas-que-moldaram-o-mundo-e-o-que-eles-tem-para-nos-ensinar/artigo/959515f0-4e99-4384-9d53-113644b5ec12"
+    },
+    {
+      "id_excel": 10,
+      "title": "Vidas Secas",
+      "author": "Graciliano Ramos",
+      "isbn": "9786550971298",
+      "image_url": "https://livrarialoyola.fbitsstatic.net/img/p/vidas-secas-334013/528801.jpg?h=800&qs=ignore&v=no-change&w=800",
+      "page_url": "https://www.livrarialoyola.com.br/produto/vidas-secas-334013"
+    }
+  ]
+}
