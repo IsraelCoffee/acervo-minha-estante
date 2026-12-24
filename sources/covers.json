@@ -476,6 +476,266 @@
         0.57,
         0.94
       ]
+    },
+    {
+      "id_excel": 39,
+      "title": "A divina comédia — Inferno",
+      "author": "Dante Alighieri",
+      "isbn": "9788573261219",
+      "image_url": "https://imgs.extra.com.br/102108/2xg.jpg?imwidth=1000",
+      "page_url": "https://www.extra.com.br/livro-box-a-divina-comedia-03-volumes-dante-alighieri/p/102108"
+    },
+    {
+      "id_excel": 40,
+      "title": "A divina comédia — Purgatório",
+      "author": "Dante Alighieri",
+      "isbn": "9788573261226",
+      "image_url": "https://down-br.img.susercontent.com/file/sg-11134201-7rd3y-m6rejzkkq8wq90",
+      "page_url": "https://shopee.com.br/A-Divina-Com%C3%A9dia-Purgat%C3%B3rio-Dante-Alighieri-%28Edi%C3%A7%C3%A3o-Bil%C3%ADngue%29-i.486142656.22098251750"
+    },
+    {
+      "id_excel": 41,
+      "title": "A divina comédia — Paraíso",
+      "author": "Dante Alighieri",
+      "isbn": "9788573261233",
+      "image_url": "https://imgs.extra.com.br/102108/3xg.jpg?imwidth=1000",
+      "page_url": "https://www.extra.com.br/livro-box-a-divina-comedia-03-volumes-dante-alighieri/p/102108"
+    },
+    {
+      "id_excel": 42,
+      "title": "Divina Comédia — volume 2",
+      "author": "Go Nagai",
+      "isbn": "9788583623151",
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lkwijnowvchrd1",
+      "page_url": "https://www.newpop.com.br/divina-comedia-volume-2/"
+    },
+    {
+      "id_excel": 43,
+      "title": "Quando os pássaros voam para o sul",
+      "author": "Lisa Ridezén",
+      "isbn": "9788501925190",
+      "image_url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1767061-1000-1000/1190056.jpg?v=639035942071030000",
+      "page_url": "https://www.martinsfontespaulista.com.br/quando-os-passaros-voam-para-o-sul-1190056/p"
+    },
+    {
+      "id_excel": 44,
+      "title": "Odisseia",
+      "author": "Homero",
+      "isbn": "9788563560278",
+      "image_url": "https://images.tcdn.com.br/img/img_prod/825130/odisseia_28921_1_02f40cc7d232ce78cc7e0614b00f6b3b.jpg",
+      "page_url": "https://www.selectalivros.com.br/livros/odisseia"
+    },
+    {
+      "id_excel": 45,
+      "title": "Ilíada",
+      "author": "Homero",
+      "isbn": "9788563560568",
+      "image_url": "https://livrariadavila.vtexassets.com/arquivos/ids/9236397-800-800?aspect=true&height=800&v=639154193820770000&width=800",
+      "page_url": "https://www.livrariadavila.com.br/307518-iliada/p"
+    },
+    {
+      "id_excel": 46,
+      "title": "O mercado de renda fixa no Brasil",
+      "author": "José M. Varanda Neto; José C. de Souza Santos; Eduardo M. Mello",
+      "isbn": "9788580041491",
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1154955/o_mercado_de_renda_fixa_no_brasil_conceitos_precificacao_e_risco_147_1_373f0796ef341241a2e9151642a9bcdf.jpg",
+      "page_url": "https://editora.saintpaul.com.br/livros/o-mercado-de-renda-fixa-no-brasil-conceitos-precificacao-e-risco"
+    },
+    {
+      "id_excel": 47,
+      "title": "O banquete",
+      "author": "Platão",
+      "isbn": "9788573266474",
+      "image_url": "https://livrarialoyola.fbitsstatic.net/img/p/o-banquete-216479/411223.jpg?h=800&qs=ignore&v=no-change&w=800",
+      "page_url": "https://www.livrarialoyola.com.br/produto/o-banquete-216479"
+    },
+    {
+      "id_excel": 48,
+      "title": "Fédon",
+      "author": "Platão",
+      "isbn": "9788582852255",
+      "image_url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1701849-1000-1000/1142017.jpg?v=638827822395900000",
+      "page_url": "https://www.martinsfontespaulista.com.br/fedon-1142017/p"
+    },
+    {
+      "id_excel": 49,
+      "title": "A psicologia financeira",
+      "author": "Morgan Housel",
+      "isbn": "9786555111101",
+      "image_url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1366223-1000-1000/933550.jpg?v=638901884624230000",
+      "page_url": "https://www.martinsfontespaulista.com.br/a-psicologia-financeira-933550/p"
+    },
+    {
+      "id_excel": 50,
+      "title": "Rápido e devagar",
+      "author": "Daniel Kahneman",
+      "isbn": "9788539003839",
+      "image_url": "https://livrariascuritiba.vteximg.com.br/arquivos/ids/1921345-1000-1000/LV312632.jpg?v=638472598445330000",
+      "page_url": "https://www.livrariascuritiba.com.br/rapido-e-devagar-lv312632/p"
+    },
+    {
+      "id_excel": 51,
+      "title": "No país dos contrastes",
+      "author": "Edmar L. Bacha",
+      "isbn": "9786587518190",
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-luxmixlh625h85",
+      "page_url": "https://shopee.com.br/No-pa%C3%ADs-dos-contrastes-Mem%C3%B3rias-da-Inf%C3%A2ncia-ao-Plano-Real-por-Edmar-Lisboa-Bacha-Intr%C3%ADnseca-i.1208017249.23397488698"
+    },
+    {
+      "id_excel": 52,
+      "title": "Confissões",
+      "author": "Agostinho de Hipona",
+      "isbn": "9786555791716",
+      "image_url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1496700-1000-1000/1008574.jpg?v=639287443532470000",
+      "page_url": "https://www.martinsfontespaulista.com.br/confissoes-de-agostinho-de-hipona---acompanha-marcador-de-pagina-1008574/p"
+    },
+    {
+      "id_excel": 53,
+      "title": "Como pensar como um economista",
+      "author": "Robbie Mochrie",
+      "isbn": "9786555665550",
+      "image_url": "https://livrarialoyola.fbitsstatic.net/img/p/como-pensar-como-um-economista-grandes-economistas-que-moldaram-o-mundo-e-o-que-eles-tem-para-nos-e-405665/600464.jpg?h=800&qs=ignore&v=202503011807&w=800",
+      "page_url": "https://www.livrarialoyola.com.br/produto/como-pensar-como-um-economista-405665"
+    },
+    {
+      "id_excel": 54,
+      "title": "Matemática Financeira",
+      "author": "Walter de Francisco",
+      "isbn": "8522400504",
+      "image_url": "https://books.google.com/books/content?id=TmHl0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "page_url": "https://books.google.com/books/about/Matematica_financeira.html?id=TmHl0AEACAAJ"
+    },
+    {
+      "id_excel": 55,
+      "title": "Matemática para economistas",
+      "author": "Carl P. Simon; Lawrence Blume",
+      "isbn": "9788536303079",
+      "image_url": "https://static.estantevirtual.com.br/book/00/07U-3535-000/07U-3535-000_detail1.jpg?ims=fit-in%2F600x800%2Ffilters%3Afill%28fff%29%3Aquality%28100%29&ts=1712766120564",
+      "page_url": "https://www.estantevirtual.com.br/livro/matematica-para-economistas-07U-3535-000-BK"
+    },
+    {
+      "id_excel": 56,
+      "title": "Vinte Mil Léguas Submarinas",
+      "author": "Júlio Verne",
+      "isbn": "9788594318763",
+      "image_url": "https://down-br.img.susercontent.com/file/3a5f0bd8c564663ca03cf7d43e21f06e",
+      "page_url": "https://shopee.com.br/Livro-Vinte-Mil-L%C3%A9guas-Submarinas-J%C3%BAlio-Verne-i.829871777.18329368510"
+    },
+    {
+      "id_excel": 57,
+      "title": "Brasil no espelho",
+      "author": "Felipe Nunes",
+      "isbn": "9786559873081",
+      "image_url": "https://images.tcdn.com.br/img/img_prod/824711/brasil_no_espelho_vj_1_20260227100109_e9bb88a25cee.jpg",
+      "page_url": "https://www.emporiocultural.com.br/brasil-no-espelho-vj"
+    },
+    {
+      "id_excel": 58,
+      "title": "Python e R para o Cientista de Dados Moderno",
+      "author": "Rick J. Scavetta; Boyan Angelov",
+      "isbn": "9786586057959",
+      "image_url": "https://livrarialoyola.fbitsstatic.net/img/p/python-e-r-para-o-cientista-de-dados-moderno-284973/479717.jpg?h=800&qs=ignore&v=no-change&w=800",
+      "page_url": "https://www.livrarialoyola.com.br/produto/python-e-r-para-o-cientista-de-dados-moderno-284973"
+    },
+    {
+      "id_excel": 59,
+      "title": "Renda Fixa",
+      "author": "José Valentim",
+      "isbn": "9786589124092",
+      "image_url": "https://pbs.twimg.com/media/FdILzzsXkAEiJWQ.jpg",
+      "page_url": "https://x.com/IMPAOficial/status/1572332444904292353",
+      "quad": [
+        0.557,
+        0.229,
+        0.557,
+        0.84,
+        0.902,
+        0.781,
+        0.908,
+        0.225
+      ],
+      "quad_size": [
+        260,
+        360
+      ]
+    },
+    {
+      "id_excel": 60,
+      "title": "Raízes do Brasil",
+      "author": "Sérgio Buarque de Holanda",
+      "isbn": "9788535925487",
+      "image_url": "https://static.estantevirtual.com.br/book/00/05Y-8731-000/05Y-8731-000_detail1.jpg?ims=fit-in%2F600x800%2Ffilters%3Afill%28fff%29%3Aquality%28100%29&ts=1712761899775",
+      "page_url": "https://www.estantevirtual.com.br/livro/raizes-do-brasil-05Y-8731-000-BK"
+    },
+    {
+      "id_excel": 61,
+      "title": "Escrever melhor",
+      "author": "Dad Squarisi; Arlete Salvador",
+      "isbn": "9788572443906",
+      "image_url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/991748-1000-1000/508592_ampliada.jpg?v=637265520257000000",
+      "page_url": "https://www.martinsfontespaulista.com.br/escrever-melhor-508592/p"
+    },
+    {
+      "id_excel": 62,
+      "title": "O processo",
+      "author": "Franz Kafka",
+      "isbn": "9786556405490",
+      "image_url": "https://cdn.awsli.com.br/2088/2088593/produto/249453976/o-processo-i5wenksj6o.jpg",
+      "page_url": "https://www.novafronteira.com.br/o-processo"
+    },
+    {
+      "id_excel": 63,
+      "title": "A apologia de Sócrates",
+      "author": "Platão",
+      "isbn": "9788552100669",
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_753589-MLA96870983249_102025-O.webp",
+      "page_url": "https://www.mercadolivre.com.br/livro-apologia-de-socrates-de-platon-editora-edipro-edicoes-profissionais-ltda-capa-mole-2019/p/MLB19306974"
+    },
+    {
+      "id_excel": 64,
+      "title": "A cabeça do santo",
+      "author": "Socorro Acioli",
+      "isbn": "9788535923698",
+      "image_url": "https://down-br.img.susercontent.com/file/sg-11134201-7rdvp-mcrc5jy8hyl0e9",
+      "page_url": "https://shopee.com.br/Livro-A-Cabe%C3%A7a-do-Santo-Editora-Companhia-das-Letras-Socorro-Acioli-i.308350904.20899844107"
+    },
+    {
+      "id_excel": 65,
+      "title": "A revolução dos bichos",
+      "author": "George Orwell",
+      "isbn": "9788535909555",
+      "image_url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/1445381-1000-1000/234429.jpg?v=638416282997100000",
+      "page_url": "https://www.martinsfontespaulista.com.br/a-revolucao-dos-bichos---traducao-de-heitor-aquino-ferreira-234429/p"
+    },
+    {
+      "id_excel": 66,
+      "title": "Noites Brancas",
+      "author": "Fiódor Dostoiévski",
+      "isbn": "9786550970284",
+      "image_url": "https://martinsfontespaulista.vteximg.com.br/arquivos/ids/203990-1000-1000/900898.jpg?v=638933210669870000",
+      "page_url": "https://www.martinsfontespaulista.com.br/noites-brancas-900898/p"
+    },
+    {
+      "id_excel": 67,
+      "title": "A metamorfose",
+      "author": "Franz Kafka",
+      "isbn": "9788594318787",
+      "image_url": "https://cdn.awsli.com.br/800x800/2738/2738514/produto/351646553/1-jpg-1200px-u0vuohodc1.jpg",
+      "page_url": "https://www.inventiostore.com.br/livro-a-metamorfose-franz-kafka-editora-principis"
+    },
+    {
+      "id_excel": 68,
+      "title": "Freakonomics",
+      "author": "Steven D. Levitt; Stephen J. Dubner",
+      "isbn": "9788550811154",
+      "image_url": "https://altabooks.com.br/wp-content/uploads/2021/07/3D_Freakonomics.jpg",
+      "page_url": "https://altabooks.com.br/produto/freakonomics/",
+      "crop": [
+        0.28,
+        0.02,
+        1,
+        0.9
+      ]
     }
   ]
 }
